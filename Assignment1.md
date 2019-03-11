@@ -11,7 +11,7 @@
 
 ### **YOUTUBE LINK**
 
-### **UML DIAGRAM**
+### **UML CLASS DIAGRAM**
 
 ### **REFERENCE**
 https://github.com/STIW3054-A182/Assignments/blob/master/carroll2005.pdf
