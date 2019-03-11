@@ -1,1 +1,9 @@
-Welcome to the 250623-STIW3054-A182-A1 wiki!
+### **OUTPUT**
+
+
+![](https://github.com/nabilahnorizan/250623-STIW3054-A182-A1/blob/master/1.PNG)
+![](https://github.com/nabilahnorizan/250623-STIW3054-A182-A1/blob/master/2.PNG)
+![](https://github.com/nabilahnorizan/250623-STIW3054-A182-A1/blob/master/3.PNG)
+![](https://github.com/nabilahnorizan/250623-STIW3054-A182-A1/blob/master/4.PNG)
+![](https://github.com/nabilahnorizan/250623-STIW3054-A182-A1/blob/master/5.PNG)
+![](https://github.com/nabilahnorizan/250623-STIW3054-A182-A1/blob/master/6.PNG)
